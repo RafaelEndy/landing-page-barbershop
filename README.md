@@ -1,5 +1,7 @@
 # Landing Page — Barbershop
 
+🔗 **[Live demo](https://rafaelendy.github.io/landing-page-barbershop/)**
+
 This is a landing page built with plain HTML, CSS, and JavaScript (no frameworks, no build step) for a fictional barbershop — the kind of project a small local business would commission a freelancer for.
 
 ## Features
