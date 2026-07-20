@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbearia Alameda — Corte, barba e navalha</title>
+<meta name="description" content="Barbearia Alameda: cortes clássicos e modernos, barba na navalha, ambiente sem pressa. Agende seu horário.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#topo" class="brand">
+      <span class="brand-mark">✂</span>
+      <span class="brand-name">Barbearia<br>Alameda</span>
+    </a>
+
+    <nav class="nav" id="mainNav">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#agendar" class="nav-cta">Agendar horário</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="topo">
+
+  <section class="hero">
+    <div class="hero-stripes" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Rua da Alameda, 214 — seg a sáb, 9h–19h</p>
+      <h1 class="hero-title">Corte com<br><span>calma e navalha.</span></h1>
+      <p class="hero-sub">
+        Sem cadeira vazia às pressas, sem corte apressado. Cada cliente tem
+        o tempo que o corte pede — do degradê clássico à barba feita na navalha quente.
+      </p>
+      <div class="hero-actions">
+        <a href="#agendar" class="btn btn-primary">Agendar horário</a>
+        <a href="#servicos" class="btn btn-ghost">Ver serviços e preços</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>DEGRADÊ</span><span>·</span><span>BARBA NA NAVALHA</span><span>·</span>
+      <span>SOBRANCELHA</span><span>·</span><span>CORTE INFANTIL</span><span>·</span>
+      <span>TOALHA QUENTE</span><span>·</span><span>ACABAMENTO</span><span>·</span>
+      <span>DEGRADÊ</span><span>·</span><span>BARBA NA NAVALHA</span><span>·</span>
+      <span>SOBRANCELHA</span><span>·</span><span>CORTE INFANTIL</span><span>·</span>
+      <span>TOALHA QUENTE</span><span>·</span><span>ACABAMENTO</span><span>·</span>
+    </div>
+  </section>
+
+  <section class="section" id="servicos">
+    <div class="section-inner">
+      <p class="eyebrow">O que fazemos</p>
+      <h2 class="section-title">Quadro de preços</h2>
+
+      <ul class="price-list reveal">
+        <li class="price-row">
+          <span class="price-name">Corte degradê</span>
+          <span class="price-dots" aria-hidden="true"></span>
+          <span class="price-value">R$ 45</span>
+        </li>
+        <li class="price-row">
+          <span class="price-name">Barba na navalha</span>
+          <span class="price-dots" aria-hidden="true"></span>
+          <span class="price-value">R$ 35</span>
+        </li>
+        <li class="price-row">
+          <span class="price-name">Corte + barba</span>
+          <span class="price-dots" aria-hidden="true"></span>
+          <span class="price-value">R$ 70</span>
+        </li>
+        <li class="price-row">
+          <span class="price-name">Sobrancelha na navalha</span>
+          <span class="price-dots" aria-hidden="true"></span>
+          <span class="price-value">R$ 15</span>
+        </li>
+        <li class="price-row">
+          <span class="price-name">Corte infantil (até 10 anos)</span>
+          <span class="price-dots" aria-hidden="true"></span>
+          <span class="price-value">R$ 35</span>
+        </li>
+        <li class="price-row">
+          <span class="price-name">Acabamento (pézinho)</span>
+          <span class="price-dots" aria-hidden="true"></span>
+          <span class="price-value">R$ 15</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="sobre">
+    <div class="section-inner about-grid">
+      <div class="about-copy reveal">
+        <p class="eyebrow">Desde 2018</p>
+        <h2 class="section-title">Barbearia de bairro, ofício de verdade</h2>
+        <p>
+          A Alameda nasceu de uma cadeira só, num puxadinho de garagem.
+          Hoje são quatro cadeiras e a mesma regra de sempre: nenhum
+          cliente sai sem aprovar o próprio corte no espelho.
+        </p>
+        <p>
+          Trabalhamos com toalha quente, navalha de verdade e tempo
+          suficiente pra fazer certo — nada de cortar rápido pra encaixar
+          mais um na fila.
+        </p>
+      </div>
+
+      <dl class="about-stats reveal">
+        <div class="stat">
+          <dt>Anos de ofício</dt>
+          <dd>7</dd>
+        </div>
+        <div class="stat">
+          <dt>Cadeiras</dt>
+          <dd>4</dd>
+        </div>
+        <div class="stat">
+          <dt>Cortes por semana</dt>
+          <dd>~180</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="depoimentos">
+    <div class="section-inner">
+      <p class="eyebrow">Quem já sentou na cadeira</p>
+      <h2 class="section-title">Depoimentos</h2>
+
+      <div class="testimonial-carousel reveal" id="testimonialCarousel">
+        <div class="testimonial-track" id="testimonialTrack">
+          <blockquote class="testimonial">
+            <p>“Sou cliente desde a garagem. Hoje levo o filho junto — mesmo capricho de sempre.”</p>
+            <footer>— Marcos T., cliente há 6 anos</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“Primeira barbearia que não teve pressa pra me atender. Voltei três vezes só esse mês.”</p>
+            <footer>— Daniel R., cliente há 8 meses</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“A barba na navalha vale a viagem do outro lado da cidade. Ponto.”</p>
+            <footer>— Íris S., leva o marido toda quinzena</footer>
+          </blockquote>
+        </div>
+
+        <div class="testimonial-controls">
+          <button type="button" id="testimonialPrev" aria-label="Depoimento anterior">‹</button>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+          <button type="button" id="testimonialNext" aria-label="Próximo depoimento">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="agendar">
+    <div class="section-inner booking-grid">
+      <div class="booking-copy reveal">
+        <p class="eyebrow">Sem cadeira vazia, sem correria</p>
+        <h2 class="section-title">Agende seu horário</h2>
+        <p>
+          Preencha os dados abaixo. Confirmamos por telefone e você recebe
+          sua senha de atendimento — igual à que sai na hora, aqui no balcão.
+        </p>
+      </div>
+
+      <div class="booking-panel reveal">
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+            <span class="field-error" data-error-for="nome"></span>
+          </div>
+
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(79) 90000-0000" required>
+            <span class="field-error" data-error-for="telefone"></span>
+          </div>
+
+          <div class="field">
+            <label for="servico">Serviço</label>
+            <select id="servico" name="servico" required>
+              <option value="" disabled selected>Escolha um serviço</option>
+              <option value="Corte degradê">Corte degradê — R$ 45</option>
+              <option value="Barba na navalha">Barba na navalha — R$ 35</option>
+              <option value="Corte + barba">Corte + barba — R$ 70</option>
+              <option value="Sobrancelha na navalha">Sobrancelha na navalha — R$ 15</option>
+              <option value="Corte infantil">Corte infantil — R$ 35</option>
+            </select>
+            <span class="field-error" data-error-for="servico"></span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="data">Data</label>
+              <input type="date" id="data" name="data" required>
+              <span class="field-error" data-error-for="data"></span>
+            </div>
+            <div class="field">
+              <label for="horario">Horário</label>
+              <input type="time" id="horario" name="horario" required>
+              <span class="field-error" data-error-for="horario"></span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Confirmar agendamento</button>
+        </form>
+
+        <div class="ticket-stage" id="ticketStage" hidden>
+          <div class="ticket" id="ticket">
+            <div class="ticket-top">
+              <span class="ticket-label">Barbearia Alameda</span>
+              <span class="ticket-label">Senha</span>
+            </div>
+            <div class="ticket-number" id="ticketNumber">A-00</div>
+            <div class="ticket-divider" aria-hidden="true"></div>
+            <dl class="ticket-details" id="ticketDetails"></dl>
+            <p class="ticket-footnote">Guarde sua senha. Chegue com 5 minutos de antecedência.</p>
+          </div>
+          <button type="button" class="btn btn-ghost" id="ticketReset">Fazer novo agendamento</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <span class="brand-mark">✂</span>
+      <span class="brand-name">Barbearia Alameda</span>
+    </div>
+    <p>Rua da Alameda, 214 — Aracaju, SE</p>
+    <p>&copy; <span id="anoAtual"></span> Barbearia Alameda. Projeto de portfólio.</p>
+  </div>
+</footer>
+
+<button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo" hidden>↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
